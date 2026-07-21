@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Smart Middleware, produto da Andorinha Sistemas para integrar Protheus com controle, rastreabilidade e camadas bronze e prata.">
+  <title>Smart Middleware | Andorinha Sistemas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteudo</a>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">A</div>
+      <div>
+        <strong>Andorinha Sistemas</strong>
+        <span>Smart Middleware</span>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#arquitetura">Arquitetura</a>
+      <a href="#funcionalidades">Funcionalidades</a>
+      <a href="#fluxo">Fluxo</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="badge">Produto Andorinha Sistemas</div>
+        <h1>Smart Middleware para integrações Protheus com rastreabilidade total.</h1>
+        <p>
+          Uma plataforma para filas, bronze, prata, outbound e mapeamento de campos,
+          pensada para escalar integrações com controle operacional e leitura simples.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#arquitetura">Ver arquitetura</a>
+          <a class="button secondary" href="#funcionalidades">Explorar funcionalidades</a>
+        </div>
+        <ul class="hero-points">
+          <li>Fila tecnica com reprocesso</li>
+          <li>Camadas Bronze e Prata</li>
+          <li>Inbound e outbound separados</li>
+        </ul>
+      </div>
+
+      <div class="hero-panel">
+        <div class="panel-card release">
+          <span>Release</span>
+          <strong>1.0.0</strong>
+        </div>
+        <div class="panel-card stat">
+          <span>Camadas</span>
+          <strong>6 blocos</strong>
+        </div>
+        <div class="panel-visual">
+          <div class="node top">Middleware</div>
+          <div class="line"></div>
+          <div class="node mid">ZXC / ZXA</div>
+          <div class="line"></div>
+          <div class="node bottom">ZXD / ZXH / ZXB</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="arquitetura">
+      <div class="section-head">
+        <span class="eyebrow">Arquitetura</span>
+        <h2>Estrutura modular, clara e pronta para crescer.</h2>
+      </div>
+      <div class="grid architecture">
+        <article>
+          <h3>ZXC</h3>
+          <p>Fila tecnica para lock, prioridade, status e tentativas.</p>
+        </article>
+        <article>
+          <h3>ZXA</h3>
+          <p>Inbound bruto, preservando payload original e auditoria.</p>
+        </article>
+        <article>
+          <h3>ZXD</h3>
+          <p>Pre-processamento, validacao e normalizacao de dados.</p>
+        </article>
+        <article>
+          <h3>ZXH</h3>
+          <p>Camada prata com dados tratados para consumo interno.</p>
+        </article>
+        <article>
+          <h3>ZXB</h3>
+          <p>Outbound para envio, retorno e rastreio do middleware.</p>
+        </article>
+        <article>
+          <h3>ZXM / apoio</h3>
+          <p>Integracoes, processos, assinantes, de/para e dominios.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="funcionalidades">
+      <div class="section-head">
+        <span class="eyebrow">Funcionalidades</span>
+        <h2>Operacao com controle, leitura e previsibilidade.</h2>
+      </div>
+      <div class="grid features">
+        <article>
+          <h3>Rastreabilidade</h3>
+          <p>Armazena payload, erro, retorno e data de cada etapa.</p>
+        </article>
+        <article>
+          <h3>Reprocessamento</h3>
+          <p>Retenta com controle de status e tentativas por mensagem.</p>
+        </article>
+        <article>
+          <h3>Separacao de camadas</h3>
+          <p>Bronze, tratamento e prata sem misturar responsabilidades.</p>
+        </article>
+        <article>
+          <h3>Padrao Protheus</h3>
+          <p>Nomes curtos, aliases ZX e estrutura pronta para SX2/SX3.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section flow" id="fluxo">
+      <div class="section-head">
+        <span class="eyebrow">Fluxo</span>
+        <h2>Do middleware ao dado tratado em poucos passos.</h2>
+      </div>
+      <div class="timeline">
+        <div><span>01</span><strong>Middleware recebe ou envia</strong></div>
+        <div><span>02</span><strong>Fila tecnica organiza o consumo</strong></div>
+        <div><span>03</span><strong>Inbound bruto entra na bronze</strong></div>
+        <div><span>04</span><strong>Pre-processamento normaliza</strong></div>
+        <div><span>05</span><strong>Prata guarda os dados tratados</strong></div>
+        <div><span>06</span><strong>Outbound registra a resposta</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Andorinha Sistemas</strong>
+      <p>Smart Middleware para Protheus e integrações corporativas.</p>
+    </div>
+    <span>GitHub Pages</span>
+  </footer>
+</body>
+</html>
